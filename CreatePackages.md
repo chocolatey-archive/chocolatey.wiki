@@ -197,7 +197,7 @@ To test the package you just built, with the command line still open (and in the
 
 This will install the package right out of your source. As you find things you may need to fix, you will want to delete the particular package folder out of the %ChocolateyInstall%\lib folder. 
 
-If you are using a Semver dash in your package version (such as 1.0.0-beta), you will need to use the `-pre` switch or else you will get *Unable to find package* errors from `choco install`.
+If you are using a Semver dash in your package version (such as 1.0.0-beta), you will need to use the `-pre` switch or else you will get *Unable to find package* errors from `choco install`.  You can also specify `-version 1.0.0-beta` to try to install that exact version.
 
 If your changes to an existing package are not being loaded, check for a cached version of the package in %LocalAppData%\NuGet\Cache.
 
