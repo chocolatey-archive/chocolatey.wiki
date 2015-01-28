@@ -197,6 +197,8 @@ To test the package you just built, with the command line still open (and in the
 
 This will install the package right out of your source. As you find things you may need to fix, you will want to delete the particular package folder out of the %ChocolateyInstall%\lib folder. 
 
+If you are using a Semver dash in your package version (such as 1.0.0-beta), you will need to use the `-pre` switch or else you will get *Unable to find package* errors from `choco install`.
+
 If your changes to an existing package are not being loaded, check for a cached version of the package in %LocalAppData%\NuGet\Cache.
 
 `%cd%` points to the current directory. You can specify multiple directories separated by a semicolon;
@@ -209,6 +211,8 @@ When your `nuspec` specifies dependencies that are not in your source, you shoul
 ```
 You'll need to append the API path like so:
 `-source '"%cd%;http://chocolatey.org/api/v2/"'` (note the apostrophe then the double quotes here).
+
+You can also use the `-debug` switch on `choco install` to provide more information.
   
 ##Push Your Package
 
