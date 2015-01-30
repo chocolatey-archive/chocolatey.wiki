@@ -100,7 +100,7 @@ REM /disablepush
 1. We need to get a good idea of whether this will work or not. 
 1. We’ve set `/disablepush` in Ketarin global so that it only goes as far as creating packages. 
 1. Navigate to `C:\ProgramData\chocolateypackageupdater`. 
-1. Open Ketarin, find your job, and right click Update.  If everything is set good, in moments you will have a chocolatey package in the chocopkgup folder.  
+1. Open Ketarin, find your job, and right click Update.  If everything is set good, in moments you will have a Chocolatey package in the folder you set under `{PackagesFolder}\_output`, where `{PackagesFolder}` is the path you set in the course of the [*Setup*](#setup) section of this article.
 1. Inspect the resulting chocolatey package(s) for any issues.
 1. You should also test the scheduled task works appropriately.
   
