@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 After an upgrade, you may see a message similar to the following:
 ```
 The default install location has been changed to 'C:\ProgramData\chocolatey'.
