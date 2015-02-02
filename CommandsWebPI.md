@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey WebPI (choco webpi)
 ##New as of v0.9.8.13.  
 Installs products from Web Platform Installer (WebPI).  
