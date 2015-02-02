@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Help (chocolatey)
 Prints out the help text.
 `chocolatey /?` 
