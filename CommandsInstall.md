@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ## Chocolatey Install (cinst / choco install)
 Installs a package or a list of packages in a packages.config.
 `choco install packageName` or shortcut with
