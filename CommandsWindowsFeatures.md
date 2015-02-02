@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey WindowsFeatures (choco windowsfeatures)
 ##New as of v0.9.8.20.
 Installs Windows Features via the Deployment Image Servicing and Management tool on the local machine.
