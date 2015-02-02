@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Cygwin (choco cygwin)
 ##New as of v0.9.8.17.
 Installs packages from Cygwin.
