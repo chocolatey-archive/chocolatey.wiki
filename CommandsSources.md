@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Sources (choco sources)
 ##New as of v0.9.8.20.
 Allows you to manage sources with several subcommands.
