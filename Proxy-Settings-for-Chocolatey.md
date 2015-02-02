@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Installing Chocolatey behind a proxy server
 
 When trying to install chocolatey behind a proxy server, you may be faced with errors like
