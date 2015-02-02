@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ##Automatic Packages
 Automatic packages are what set chocolatey apart from other package managers. 
 http://chocolatey.org/packages/ChocolateyPackageUpdater  
