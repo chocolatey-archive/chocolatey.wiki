@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Update (cup)
 Updates an existing package to the latest version, if there is a newer version available.  
 `chocolatey update packageName` or shortcut with 
