@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Package Questions/Updates/Fixes - Triage Process
 
 If you have a question about a package itself, use the contact form on the package page on chocolatey.org to contact the maintainers. From there you usually get a response and you can ask where they keep the packages repository so you can send a pull request.
