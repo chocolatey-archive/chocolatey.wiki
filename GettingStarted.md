@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Getting Started
 ##Using chocolatey
 Now that you have chocolatey on your machine ([[need to install?|Installation]]), you can run several commands.
