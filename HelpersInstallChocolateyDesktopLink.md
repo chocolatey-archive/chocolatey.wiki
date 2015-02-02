@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 #Install-ChocolateyDesktopLink
 `Install-ChocolateyDesktopLink $targetFilePath`  
   
