@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Install Missing (choco installmissing)
 # DEPRECATED, will be removed in v1.
 **NOTE:** This functionality is no longer necessary as choco install will behave the same way when the local version / remote version are the same.  If you feel this should stay in chocolatey, please voice your concerns on the mailing list. Thanks.
