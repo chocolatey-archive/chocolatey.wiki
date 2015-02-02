@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ##RoadMap - Let's Get Chocolatey!
   
 **NOTE:** This is not always going to be updated, one can take a look at the issues list here and in the chocolatey.org feed.  
