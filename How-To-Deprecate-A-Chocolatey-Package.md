@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ## The Problem
 From time to time, a previously approved Chocolatey Package needs to be deprecated.  This could be for a number of reasons:
 
