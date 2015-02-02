@@ -1,1 +1,3 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 Is your package unqualified to be listed on the Chocolatey feed? Don't worry, you can host it on MyGet for free.  [Create an account](https://www.myget.org/Account/Login) (or log in with an account provider) to get your API key.
