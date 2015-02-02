@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Push (cpush)
 ##New as of v0.9.8.13.  
 Pushes a package to chocolatey.org (or somewhere else if source is specified).  
