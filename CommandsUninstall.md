@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ## Chocolatey Uninstall (cuninst)
 ##New as of v0.9.8.17.  
 **NOTE: This is early support for uninstall - it will continue to get better over time.** 
