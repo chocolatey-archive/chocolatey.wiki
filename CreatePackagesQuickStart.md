@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ## Creating Chocolatey Packages - TL;DR version
 
 Here's a TL;DR quick start version of the package creating tutorial. Follow these steps to create a simple package.
