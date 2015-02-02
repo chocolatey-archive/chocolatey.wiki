@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 ## The Problem
 Almost all Chocolatey Packages download a file from the internet, and then directly work with this file.  This can be an EXE or an MSI, whose location is passed directly into the ```Install-ChocolateyPackage``` Helper method, or a zip file passed into the ```Install-ChocolateyZipPackage``` Helper method.
 
