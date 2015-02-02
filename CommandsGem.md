@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Gem (choco gem)
 ##New as of v0.9.8.13.
 Installs gems from Ruby Gems.
