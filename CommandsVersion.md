@@ -1,3 +1,5 @@
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+
 # Chocolatey Version (choco version)
 Compares an installed package to the version available from a remote feed.  
 `choco version packageName` or shortcut with 
