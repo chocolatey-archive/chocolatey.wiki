@@ -1,4 +1,4 @@
-# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+# This wiki is for versions LESS THAN 0.9.9.x. If you are on a newer version, please see https://github.com/chocolatey/choco/wiki instead
 
 ##Chocolatey - kind of like apt-get, but for Windows [![](http://img.shields.io/gittip/Chocolatey.svg)](https://www.gittip.com/Chocolatey/) [![](http://img.shields.io/chocolatey/dt/chocolatey.svg)](https://chocolatey.org/packages/chocolatey) [![](http://img.shields.io/chocolatey/v/chocolatey.svg)](https://chocolatey.org/packages/chocolatey)  [![Build status](https://ci.appveyor.com/api/projects/status/jj9h1tobakhpbiwx/branch/master)](https://ci.appveyor.com/project/ferventcoder/chocolatey/branch/master)  [![](http://img.shields.io/teamcity/codebetter/bt802.svg)](http://teamcity.codebetter.com/viewType.html?buildTypeId=bt802)
 ###You can just call me Chocolatey.  
