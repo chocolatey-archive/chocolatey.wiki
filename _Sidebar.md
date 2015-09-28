@@ -1,3 +1,6 @@
+# This wiki is for versions LESS THAN 0.9.9.x. If you are on a newer version, please see https://github.com/chocolatey/choco/wiki instead
+
+
 [Why Chocolatey?](https://github.com/chocolatey/chocolatey/wiki/Why)
 
 [How to install](https://github.com/chocolatey/chocolatey/wiki/installation)  
