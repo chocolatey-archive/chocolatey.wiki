@@ -1,4 +1,4 @@
-# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+# FOR 0.9.9+ use https://github.com/chocolatey/choco/wiki/CommandsReference instead
 #Command Reference
 
 This is a listing of all of the different things you can pass to chocolatey.
