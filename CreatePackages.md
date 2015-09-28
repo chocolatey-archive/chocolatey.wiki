@@ -1,4 +1,4 @@
-# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+# FOR 0.9.9+ use https://github.com/chocolatey/choco/wiki/CreatePackages instead
 
 #Creating Chocolatey Packages
 
