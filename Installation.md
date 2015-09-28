@@ -1,4 +1,4 @@
-# FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki/Installation instead
+# FOR 0.9.9+ use https://github.com/chocolatey/choco/wiki/Installation instead
 
 ## Installing Chocolatey  
 Chocolatey installs in seconds...  
