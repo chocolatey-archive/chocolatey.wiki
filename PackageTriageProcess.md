@@ -1,4 +1,4 @@
-# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki/PackageTriageProcess instead
 
 # Package Questions/Updates/Fixes - Triage Process
 
