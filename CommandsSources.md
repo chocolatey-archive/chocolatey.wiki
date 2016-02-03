@@ -1,4 +1,4 @@
-# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki instead
+# DEPRECATED FOR 0.9.9+ - use https://github.com/chocolatey/choco/wiki/CommandsSources instead
 
 # Chocolatey Sources (choco sources)
 ##New as of v0.9.8.20.
